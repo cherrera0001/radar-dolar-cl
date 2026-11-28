@@ -273,3 +273,5 @@
 {"ts": "2026-11-28T08:11:08+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "25e9630"}
 {"ts": "2026-11-28T08:11:33+00:00", "comando": "bot", "codigo": 0, "duracion_s": 19818.35, "commit": "9399b0c", "atendidos": 0}
 {"ts": "2026-11-28T13:41:52+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "9399b0c"}
+{"ts": "2026-11-28T13:42:23+00:00", "comando": "bot", "codigo": 0, "duracion_s": 19819.24, "commit": "5fca722", "atendidos": 0}
+{"ts": "2026-11-28T19:12:42+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "5fca722"}
