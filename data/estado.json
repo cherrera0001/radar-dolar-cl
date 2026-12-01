@@ -15,12 +15,12 @@
    "aviso_atraso": false
   },
   "dxy": {
-   "fallas": 8,
+   "fallas": 9,
    "aviso_falla": true,
    "aviso_atraso": true
   },
   "fed_funds": {
-   "fallas": 8,
+   "fallas": 9,
    "aviso_falla": true,
    "aviso_atraso": true
   },
@@ -35,7 +35,7 @@
    "aviso_atraso": false
   },
   "vix": {
-   "fallas": 8,
+   "fallas": 9,
    "aviso_falla": true,
    "aviso_atraso": true
   }
