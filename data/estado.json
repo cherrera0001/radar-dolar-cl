@@ -2,7 +2,6 @@
  "ultima_actualizacion": {
   "fecha": "2026-12-08",
   "errores": [
-   "no se pudo leer https://mindicador.cl/api/tpm/2026: Remote end closed connection without response",
    "no se pudo leer https://fred.stlouisfed.org/graph/fredgraph.csv: The read operation timed out",
    "no se pudo leer https://fred.stlouisfed.org/graph/fredgraph.csv: The read operation timed out",
    "no se pudo leer https://fred.stlouisfed.org/graph/fredgraph.csv: The read operation timed out",
@@ -16,17 +15,17 @@
    "aviso_atraso": false
   },
   "dxy": {
-   "fallas": 11,
+   "fallas": 12,
    "aviso_falla": true,
    "aviso_atraso": true
   },
   "fed_funds": {
-   "fallas": 11,
+   "fallas": 12,
    "aviso_falla": true,
    "aviso_atraso": true
   },
   "tpm": {
-   "fallas": 1,
+   "fallas": 0,
    "aviso_falla": false,
    "aviso_atraso": false
   },
@@ -36,7 +35,7 @@
    "aviso_atraso": false
   },
   "vix": {
-   "fallas": 11,
+   "fallas": 12,
    "aviso_falla": true,
    "aviso_atraso": true
   }

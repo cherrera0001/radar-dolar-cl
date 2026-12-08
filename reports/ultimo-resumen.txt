@@ -12,19 +12,19 @@ Señales (+ barato / − caro):
  · ——— Diferencial de tasas Chile - EE.UU. (6 meses): sin datos
  · ——— Aversión al riesgo (VIX): sin datos
 
-📊 Historia 2012-11 a 2026-10 (168 meses): timing dentro del mes vs DCA −0,12%.
-🧪 Fuera de muestra (2020 en adelante) vs DCA: timing v0.1 −0,13% · acumular si caro −0,09%
+📊 Historia 2012-11 a 2026-11 (169 meses): timing dentro del mes vs DCA −0,13%.
+🧪 Fuera de muestra (2020 en adelante) vs DCA: timing v0.1 −0,15% · acumular si caro −0,19%
 
 ⚠️ no se pudo leer https://fred.stlouisfed.org/graph/fredgraph.csv: The read operation timed out
 ⚠️ no se pudo leer https://fred.stlouisfed.org/graph/fredgraph.csv: The read operation timed out
 ⚠️ no se pudo leer https://fred.stlouisfed.org/graph/fredgraph.csv: The read operation timed out
 ⚠️ conciliación BCCh no disponible: faltan BCCH_USER / BCCH_PASS
 ⚠️ dxy: datos atrasados
-⚠️ dxy: fuente fallando hace 9 días hábiles
+⚠️ dxy: fuente fallando hace 12 días hábiles
 ⚠️ fed_funds: datos atrasados
-⚠️ fed_funds: fuente fallando hace 9 días hábiles
+⚠️ fed_funds: fuente fallando hace 12 días hábiles
 ⚠️ vix: datos atrasados
-⚠️ vix: fuente fallando hace 9 días hábiles
+⚠️ vix: fuente fallando hace 12 días hábiles
 
 Contexto: el semáforo describe el precio. Fuera de muestra, no ha superado a comprar una cuota fija cada mes (DCA). Detalle: https://github.com/cherrera0001/radar-dolar-cl/blob/main/docs/INVESTIGACION.md
 Fuentes: mindicador.cl (dólar observado, cobre, TPM) y FRED (índice amplio del dólar DTWEXBGS, Fed funds, VIX). Herramienta personal; no es asesoría financiera.
