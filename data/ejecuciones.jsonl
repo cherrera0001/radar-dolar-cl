@@ -395,3 +395,5 @@
 {"ts": "2026-12-12T04:56:57+00:00", "comando": "alerta", "codigo": 0, "duracion_s": 0.13, "commit": "1845c77"}
 {"ts": "2026-12-12T04:56:58+00:00", "comando": "accion", "codigo": 0, "duracion_s": 0.0, "commit": "1845c77"}
 {"ts": "2026-12-12T04:56:58+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "1845c77"}
+{"ts": "2026-12-12T07:20:55+00:00", "comando": "vigia", "codigo": 0, "duracion_s": 0.0, "commit": "430b868"}
+{"ts": "2026-12-12T07:20:55+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "430b868"}
