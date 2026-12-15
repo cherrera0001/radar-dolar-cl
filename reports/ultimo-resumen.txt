@@ -20,11 +20,11 @@ Señales (+ barato / − caro):
 ⚠️ no se pudo leer https://fred.stlouisfed.org/graph/fredgraph.csv: The read operation timed out
 ⚠️ conciliación BCCh no disponible: faltan BCCH_USER / BCCH_PASS
 ⚠️ dxy: datos atrasados
-⚠️ dxy: fuente fallando hace 12 días hábiles
+⚠️ dxy: fuente fallando hace 17 días hábiles
 ⚠️ fed_funds: datos atrasados
-⚠️ fed_funds: fuente fallando hace 12 días hábiles
+⚠️ fed_funds: fuente fallando hace 17 días hábiles
 ⚠️ vix: datos atrasados
-⚠️ vix: fuente fallando hace 12 días hábiles
+⚠️ vix: fuente fallando hace 17 días hábiles
 
 Contexto: el semáforo describe el precio. Fuera de muestra, no ha superado a comprar una cuota fija cada mes (DCA). Detalle: https://github.com/cherrera0001/radar-dolar-cl/blob/main/docs/INVESTIGACION.md
 Fuentes: mindicador.cl (dólar observado, cobre, TPM) y FRED (índice amplio del dólar DTWEXBGS, Fed funds, VIX). Herramienta personal; no es asesoría financiera.
