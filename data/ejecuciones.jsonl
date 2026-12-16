@@ -425,7 +425,5 @@
 {"ts": "2026-12-15T19:03:20+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "8f674f1"}
 {"ts": "2026-12-15T19:03:47+00:00", "comando": "bot", "codigo": 0, "duracion_s": 19811.73, "commit": "95ee414", "atendidos": 0}
 {"ts": "2026-12-16T00:33:59+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "95ee414"}
-{"ts": "2026-12-16T05:18:48+00:00", "comando": "actualizar", "codigo": 0, "duracion_s": 1020.79, "commit": "8c9d754", "errores": 4, "avisos": 0, "notas": 0, "cambios": 3}
-{"ts": "2026-12-16T05:35:50+00:00", "comando": "alerta", "codigo": 0, "duracion_s": 0.18, "commit": "8c9d754"}
-{"ts": "2026-12-16T05:35:50+00:00", "comando": "accion", "codigo": 0, "duracion_s": 0.0, "commit": "8c9d754"}
-{"ts": "2026-12-16T05:35:51+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "8c9d754"}
+{"ts": "2026-12-16T00:34:20+00:00", "comando": "bot", "codigo": 0, "duracion_s": 19808.87, "commit": "8c9d754", "atendidos": 0}
+{"ts": "2026-12-16T06:04:29+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "8c9d754"}
