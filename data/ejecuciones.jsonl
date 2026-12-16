@@ -429,3 +429,5 @@
 {"ts": "2026-12-16T06:04:29+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "8c9d754"}
 {"ts": "2026-12-16T06:04:55+00:00", "comando": "bot", "codigo": 0, "duracion_s": 19812.15, "commit": "0a91af7", "atendidos": 0}
 {"ts": "2026-12-16T11:35:08+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "0a91af7"}
+{"ts": "2026-12-16T11:35:28+00:00", "comando": "bot", "codigo": 2, "duracion_s": 9525.85, "commit": "258987d", "error": "getUpdates falló 5 veces seguidas: getUpdates: sin respuesta válida de Telegram (URLError)"}
+{"ts": "2026-12-16T14:14:14+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.6, "commit": "258987d"}
