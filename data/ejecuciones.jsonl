@@ -493,3 +493,4 @@
 {"ts": "2026-12-23T11:41:23+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "f733c23"}
 {"ts": "2026-12-23T11:41:52+00:00", "comando": "bot", "codigo": 0, "duracion_s": 19822.64, "commit": "12f964a", "atendidos": 0}
 {"ts": "2026-12-23T17:12:15+00:00", "comando": "caida", "codigo": 0, "duracion_s": 0.0, "commit": "12f964a"}
+{"ts": "2026-12-23T18:39:29+00:00", "comando": "alerta", "codigo": 0, "duracion_s": 0.2, "commit": "b800a98"}
